@@ -1,0 +1,6 @@
+{
+  "name": "UAB „Šerkšnė“",
+  "description": "UAB „Šerkšnė“ – drabužių taisymas, siuvykla, darbo drabužių gamyba, lombardo ir patalpų nuomos paslaugos Kaune nuo 1992 metų.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

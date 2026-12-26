@@ -1,0 +1,12 @@
+# Legacy URL redirects for previous serksne.lt structure
+/siuvykla /#siuvykla 301
+/siuvimo-gamyba /#gamyba 301
+/gamyba /#gamyba 301
+/darbo-drabuziai /#gamyba 301
+/lombardas /#lombardas 301
+/nuoma /#nuoma 301
+/apgyvendinimas /#nuoma 301
+/apie-mus /#apie 301
+/kontaktai /#kontaktai 301
+/duk /#duk 301
+/galerija /#galerija 301
